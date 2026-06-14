@@ -1,0 +1,46 @@
+{
+  "name": "chat-state-filesystem",
+  "version": "0.0.1",
+  "description": "Filesystem state adapter for Chat SDK with injectable fs storage",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "bun run clean && bunup",
+    "clean": "rm -rf dist",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "sideEffects": false,
+  "optionalDependencies": {
+    "chat": "^4.30.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.14",
+    "bunup": "^0.16.32",
+    "typescript": "^6.0.3"
+  },
+  "keywords": [
+    "chat",
+    "chat-sdk",
+    "state",
+    "state-adapter",
+    "filesystem",
+    "file-system",
+    "typescript"
+  ],
+  "license": "MIT"
+}
