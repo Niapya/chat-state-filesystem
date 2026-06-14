@@ -1,20 +1,42 @@
 {
-  "name": "chat-state-filesystem",
-  "version": "0.0.1",
-  "description": "Filesystem state adapter for Chat SDK with injectable fs storage",
-  "type": "module",
-  "main": "./dist/index.js",
-  "module": "./dist/index.js",
-  "types": "./dist/index.d.ts",
+  "description": "Chat SDK Filesystem State Adapter",
+  "devDependencies": {
+    "@types/bun": "^1.3.14",
+    "bunup": "^0.16.32",
+    "typescript": "^6"
+  },
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.js"
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
     }
   },
   "files": [
     "dist"
   ],
+  "keywords": [
+    "chat",
+    "chat-sdk",
+    "file-system",
+    "filesystem",
+    "state",
+    "state-adapter",
+    "typescript"
+  ],
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "name": "chat-state-filesystem",
+  "optionalDependencies": {
+    "chat": "^4.30.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "repository": {
+    "url": "https://github.com/Niapya/chat-state-filesystem"
+  },
   "scripts": {
     "build": "bun run clean && bunup",
     "clean": "rm -rf dist",
@@ -22,25 +44,7 @@
     "typecheck": "tsc --noEmit"
   },
   "sideEffects": false,
-  "optionalDependencies": {
-    "chat": "^4.30.0"
-  },
-  "publishConfig": {
-    "access": "public"
-  },
-  "devDependencies": {
-    "@types/bun": "^1.3.14",
-    "bunup": "^0.16.32",
-    "typescript": "^6.0.3"
-  },
-  "keywords": [
-    "chat",
-    "chat-sdk",
-    "state",
-    "state-adapter",
-    "filesystem",
-    "file-system",
-    "typescript"
-  ],
-  "license": "MIT"
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "version": "0.0.1"
 }
